@@ -10,7 +10,7 @@ All telemetry and non-browsing services ( AI, pocket) are disabled. The only tim
 How we are differnt from Librewolf?
 Umbra uses the built in firefox password manager instead of recommending extensions. Netflix works, and we do not enable RFP ( resist fingerprinting ) by default
 as it breaks many web pages.   We also have an Umbra Control Center ( about:umbra or bottom left in setting menu) that allows you to set many privacy settings
-and set profiles for individual web sites.
+and set profiles for individual web sites. ( may be more differences just the top of my head)
 
 
 
