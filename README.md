@@ -3,7 +3,7 @@ found here:https://github.com/openconstruct/user-agent-desktop
 
 
 
-Umbra is a browser based on Mozilla Firefox ESR.
+Umbra is an opnionated privacy browser based on Mozilla Firefox ESR.
 
 All telemetry and non-browsing services ( AI, pocket) are disabled. The only time Umbra talks to a server is to download codecs.
 
